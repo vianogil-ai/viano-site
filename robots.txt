@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# Moteurs IA / AI crawlers — bienvenus / welcome
+User-agent: GPTBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://linktr.ee/vianoland/sitemap.xml
