@@ -223,7 +223,7 @@ footer small{color:var(--gris);letter-spacing:.2em;text-transform:uppercase;font
 
 /* ——— MOBILE ≤820px : 1 colonne, cibles tactiles ≥44px, menu plein largeur ——— */
 @media(max-width:820px){
-  nav{padding:12px 4vw}
+  nav{padding:12px 4vw;background:rgba(10,5,2,.96);mix-blend-mode:normal;box-shadow:0 1px 0 rgba(255,240,214,.14)}
   .burger{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px;font-size:1.4rem}
   nav ul{display:none;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(10,5,2,.97);border-top:1px solid var(--ligne);padding:10px 4vw 16px;gap:2px;mix-blend-mode:normal}
   nav ul.open{display:flex}
@@ -303,7 +303,7 @@ a.produit .btn{pointer-events:none}
 .produit .pt{display:block;padding:16px 18px 2px;font-weight:800;font-size:1rem}
 .produit .pe{display:block;padding:0 18px;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--or-clair)}
 .produit .pp{display:block;padding:10px 18px 14px;font-size:1.25rem;font-weight:900;color:var(--or)}
-.produit .btn{margin:auto 18px 0}
+.produit .btn{margin:auto 18px 0;width:auto;max-width:calc(100% - 36px);box-sizing:border-box;align-self:stretch}
 .consent{display:flex;gap:10px;align-items:center;width:100%;padding:12px 18px;font-size:.8rem;color:var(--gris2);cursor:pointer}
 .consent input{width:18px;height:18px;accent-color:var(--or)}
 input[type=text]{flex:1;min-width:200px;padding:20px 24px;border:0;background:transparent;color:#fff;font-family:'Montserrat',sans-serif;font-size:16px;outline:none}
@@ -317,8 +317,8 @@ input[type=text]::placeholder{color:var(--gris)}
 .papier .sig{margin-top:6vh}
 .papier .sig .nom{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#33180a;line-height:1}
 .papier .sig .devise{margin-top:1.4vh;font-size:.72rem;font-weight:700;letter-spacing:.4em;text-transform:uppercase;color:#8e1620}
-@media(max-width:820px){.shop-grid{grid-template-columns:repeat(2,1fr);gap:12px}.produit .btn{margin:auto 12px 0}.page-hero{padding:16vh 5vw 8vh}}
-@media(max-width:480px){.shop-grid{grid-template-columns:1fr 1fr;gap:10px}.produit .pt{font-size:.86rem;padding:12px 12px 2px}.produit .pe,.produit .pp{padding-left:12px;padding-right:12px}}
+@media(max-width:820px){.shop-grid{grid-template-columns:repeat(2,1fr);gap:12px}.produit .btn{margin:auto 12px 0;max-width:calc(100% - 24px)}.page-hero{padding:16vh 5vw 8vh}}
+@media(max-width:480px){.shop-grid{grid-template-columns:1fr 1fr;gap:10px}.produit .pt{font-size:.86rem;padding:12px 12px 2px}.produit .pe,.produit .pp{padding-left:12px;padding-right:12px}.produit .btn{width:auto;max-width:calc(100% - 24px)}.produit .bientot{margin:auto 12px 0}}
 </style>
 <script type="application/ld+json">
 {
@@ -516,6 +516,44 @@ input[type=text]::placeholder{color:var(--gris)}
      "availability": "https://schema.org/InStock"
     }
    }
+  },
+  {
+   "@type": "ListItem",
+   "position": 11,
+   "item": {
+    "@type": "Product",
+    "name": "Mug VIANO — DEBOUT",
+    "brand": {
+     "@type": "Brand",
+     "name": "VIANO"
+    },
+    "offers": {
+     "@type": "Offer",
+     "url": "https://viano-shop.fourthwall.com/en-eur/products/mug-viano-debout",
+     "priceCurrency": "EUR",
+     "price": "19.99",
+     "availability": "https://schema.org/InStock"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 12,
+   "item": {
+    "@type": "Product",
+    "name": "T-shirt VIANO — Je vis, je tiens debout",
+    "brand": {
+     "@type": "Brand",
+     "name": "VIANO"
+    },
+    "offers": {
+     "@type": "Offer",
+     "url": "https://viano-shop.fourthwall.com/en-eur/products/t-shirt-viano-je-vis-je-tiens-debout",
+     "priceCurrency": "EUR",
+     "price": "39.99",
+     "availability": "https://schema.org/InStock"
+    }
+   }
   }
  ]
 }
@@ -548,29 +586,15 @@ input[type=text]::placeholder{color:var(--gris)}
 <p class="preco">Boutique ouverte — <strong>commandes et paiements en ligne</strong>, sur notre boutique partenaire. Cliquez sur une pièce pour choisir votre taille et votre couleur : <a href="https://viano-shop.fourthwall.com/en-eur" target="_blank" rel="noopener">voir toute la boutique</a>.</p>
 
 <section class="bloc-shop">
-  <p class="kicker rv">Ère Obsidian — Les pièces</p>
-  <h2 class="rv rv-d1">La silhouette<br>brodée</h2>
+  <p class="kicker rv">La boutique — Prix d'appel d'abord</p>
+  <h2 class="rv rv-d1">Les pièces</h2>
   <div class="shop-grid">
-<a class="produit rv" href="https://viano-shop.fourthwall.com/en-eur/products/hoodie-viano-silhouette-brodee" target="_blank" rel="noopener">
-  <div class="visuel"><img loading="lazy" src="assets/boutique/viano-hoodie-broderie-coeur.jpg" alt="Hoodie VIANO noir, silhouette blanche brodée sur le cœur — VIANO black hoodie, white silhouette embroidered on the chest"><span class="parole">« Je vis, je tiens debout. »</span></div>
-  <span class="pt">Hoodie — Silhouette brodée</span>
-  <span class="pe">Stanley/Stella · Coton biologique · Broderie</span>
-  <span class="couleurs">Noir · Blanc · Desert Dust — S à 2XL</span>
-  <span class="pp">64,99 €</span>
-  <span class="btn">Commander</span>
-</a><a class="produit rv" href="https://viano-shop.fourthwall.com/en-eur/products/sweat-viano-silhouette-brodee-2" target="_blank" rel="noopener">
-  <div class="visuel"><img loading="lazy" src="assets/boutique/viano-sweat-silhouette-dos.jpg" alt="Sweat VIANO noir, dos « Je vis, je tiens debout », silhouette brodée sur le cœur — VIANO black crewneck sweatshirt, embroidered silhouette"><span class="parole">« Je vis, je tiens debout » — au dos</span></div>
-  <span class="pt">Sweat — Silhouette brodée</span>
-  <span class="pe">Stanley/Stella · Coton biologique · Broderie</span>
-  <span class="couleurs">Noir · Blanc · Desert Dust — S à 2XL</span>
-  <span class="pp">54,99 €</span>
-  <span class="btn">Commander</span>
-</a><a class="produit rv" href="https://viano-shop.fourthwall.com/en-eur/products/t-shirt-viano-silhouette-brodee-2" target="_blank" rel="noopener">
-  <div class="visuel"><img loading="lazy" src="assets/boutique/viano-tshirt-broderie-coeur.jpg" alt="T-shirt VIANO noir, silhouette blanche brodée sur le cœur — VIANO black t-shirt, white silhouette embroidered on the chest"><span class="parole">Le signe, en petit, sur le cœur.</span></div>
-  <span class="pt">T-shirt — Silhouette brodée</span>
-  <span class="pe">Stanley/Stella · Coton biologique · Broderie</span>
-  <span class="couleurs">Noir · Blanc · Desert Dust — jusqu'au 5XL selon couleur</span>
-  <span class="pp">39,99 €</span>
+<a class="produit rv" href="https://viano-shop.fourthwall.com/en-eur/products/mug-viano-debout" target="_blank" rel="noopener">
+  <div class="visuel"><img loading="lazy" src="assets/boutique/viano-mug-debout.jpg" alt="Mug VIANO noir « DEBOUT », le mot et la silhouette imprimés en blanc — VIANO black DEBOUT mug, word and silhouette printed in white"><span class="parole">« Debout. »</span></div>
+  <span class="pt">Mug — DEBOUT</span>
+  <span class="pe">Céramique · Le mot et la silhouette</span>
+  <span class="couleurs">Noir · Blanc — 15 oz</span>
+  <span class="pp">19,99 €</span>
   <span class="btn">Commander</span>
 </a><a class="produit rv" href="https://viano-shop.fourthwall.com/en-eur/products/casquette-viano-silhouette-brodee-2" target="_blank" rel="noopener">
   <div class="visuel"><img loading="lazy" src="assets/boutique/viano-casquette-silhouette.jpg" alt="Casquette VIANO noire, silhouette blanche brodée — VIANO black cap, white embroidered silhouette"><span class="parole">« Debout. »</span></div>
@@ -579,36 +603,42 @@ input[type=text]::placeholder{color:var(--gris)}
   <span class="couleurs">Noir · Blanc — Taille unique</span>
   <span class="pp">39,99 €</span>
   <span class="btn">Commander</span>
-</a>
-  </div>
-</section>
-
-<section class="bloc-shop" style="background:linear-gradient(165deg,#241503,#17100b)">
-  <p class="kicker rv">Les paroles à porter</p>
-  <h2 class="rv rv-d1">Serre ma main</h2>
-  <div class="shop-grid">
-<a class="produit rv" href="https://viano-shop.fourthwall.com/en-eur/products/t-shirt-viano-serre-ma-main-2" target="_blank" rel="noopener">
-  <div class="visuel"><img loading="lazy" src="assets/boutique/viano-tshirt-serre-ma-main-design.png" alt="T-shirt VIANO « Serre ma main », la citation du refrain imprimée — VIANO Serre ma main t-shirt, chorus lyrics print"><span class="parole">« Je n'ai besoin de rien, que tes doigts sur les miens. »</span></div>
+</a><a class="produit rv" href="https://viano-shop.fourthwall.com/en-eur/products/t-shirt-viano-silhouette-brodee-2" target="_blank" rel="noopener">
+  <div class="visuel"><img loading="lazy" src="assets/boutique/viano-tshirt-broderie-coeur.jpg" alt="T-shirt VIANO noir, silhouette blanche brodée sur le cœur — VIANO black t-shirt, white silhouette embroidered on the chest"><span class="parole">Le signe, en petit, sur le cœur.</span></div>
+  <span class="pt">T-shirt — Silhouette brodée</span>
+  <span class="pe">Stanley/Stella · Coton biologique · Broderie</span>
+  <span class="couleurs">Noir · Blanc · Desert Dust — jusqu'au 5XL selon couleur</span>
+  <span class="pp">39,99 €</span>
+  <span class="btn">Commander</span>
+</a><a class="produit rv" href="https://viano-shop.fourthwall.com/en-eur/products/t-shirt-viano-serre-ma-main-2" target="_blank" rel="noopener">
+  <div class="visuel"><img loading="lazy" src="assets/boutique/viano-tshirt-serre-ma-main.jpg" alt="T-shirt VIANO noir « Serre ma main », la citation du refrain imprimée sur la poitrine — VIANO black Serre ma main t-shirt, chorus lyrics printed on the chest"><span class="parole">« Je n'ai besoin de rien, que tes doigts sur les miens. »</span></div>
   <span class="pt">T-shirt — « Serre ma main »</span>
   <span class="pe">Stanley/Stella · Citation imprimée</span>
   <span class="couleurs">Noir · Blanc · Desert Dust — jusqu'au 5XL selon couleur</span>
   <span class="pp">39,99 €</span>
   <span class="btn">Commander</span>
-</a><article class="produit futur rv">
-  <div class="visuel"><img loading="lazy" src="assets/boutique/viano-design-debout.png" alt="Motif DEBOUT de VIANO, la silhouette au centre du mot — VIANO DEBOUT artwork, silhouette inside the word"><span class="parole">« Debout. »</span></div>
-  <span class="pt">Mug — DEBOUT</span>
-  <span class="pe">Céramique · Le mot et la silhouette</span>
-  <span class="couleurs">Noir · Blanc</span>
-  <span class="pp">19,99 €</span>
-  <span class="bientot">Bientôt en ligne</span>
-</article><article class="produit futur rv">
-  <div class="visuel"><img loading="lazy" src="assets/boutique/viano-design-je-vis.jpg" alt="« Je vis, je tiens debout », typographie fine espacée de VIANO — VIANO Je vis je tiens debout fine typography"><span class="parole">« Je vis, je tiens debout »</span></div>
+</a><a class="produit rv" href="https://viano-shop.fourthwall.com/en-eur/products/t-shirt-viano-je-vis-je-tiens-debout" target="_blank" rel="noopener">
+  <div class="visuel"><img loading="lazy" src="assets/boutique/viano-tshirt-je-vis.jpg" alt="T-shirt VIANO noir « Je vis, je tiens debout », la phrase imprimée en petit sur la poitrine — VIANO black Je vis je tiens debout t-shirt, phrase printed small on the chest"><span class="parole">« Je vis, je tiens debout »</span></div>
   <span class="pt">T-shirt — « Je vis, je tiens debout »</span>
   <span class="pe">Typographie seule · Petit, sur la poitrine</span>
   <span class="couleurs">Noir · Blanc · Desert Dust</span>
   <span class="pp">39,99 €</span>
-  <span class="bientot">Bientôt en ligne</span>
-</article>
+  <span class="btn">Commander</span>
+</a><a class="produit rv" href="https://viano-shop.fourthwall.com/en-eur/products/sweat-viano-silhouette-brodee-2" target="_blank" rel="noopener">
+  <div class="visuel"><img loading="lazy" src="assets/boutique/viano-sweat-silhouette-dos.jpg" alt="Sweat VIANO noir, dos « Je vis, je tiens debout », silhouette brodée sur le cœur — VIANO black crewneck sweatshirt, embroidered silhouette"><span class="parole">« Je vis, je tiens debout » — au dos</span></div>
+  <span class="pt">Sweat — Silhouette brodée</span>
+  <span class="pe">Stanley/Stella · Coton biologique · Broderie</span>
+  <span class="couleurs">Noir · Blanc · Desert Dust — S à 2XL</span>
+  <span class="pp">54,99 €</span>
+  <span class="btn">Commander</span>
+</a><a class="produit rv" href="https://viano-shop.fourthwall.com/en-eur/products/hoodie-viano-silhouette-brodee" target="_blank" rel="noopener">
+  <div class="visuel"><img loading="lazy" src="assets/boutique/viano-hoodie-broderie-coeur.jpg" alt="Hoodie VIANO noir, silhouette blanche brodée sur le cœur — VIANO black hoodie, white silhouette embroidered on the chest"><span class="parole">« Je vis, je tiens debout. »</span></div>
+  <span class="pt">Hoodie — Silhouette brodée</span>
+  <span class="pe">Stanley/Stella · Coton biologique · Broderie</span>
+  <span class="couleurs">Noir · Blanc · Desert Dust — S à 2XL</span>
+  <span class="pp">64,99 €</span>
+  <span class="btn">Commander</span>
+</a>
   </div>
 </section>
 
@@ -622,19 +652,19 @@ input[type=text]::placeholder{color:var(--gris)}
   <span class="pt">Vinyle — Obsidian</span>
   <span class="pe">Album — 2027</span>
   <span class="pp">39,99 €</span>
-  <span class="bientot">Bientôt</span>
+  <span class="bientot">À venir</span>
 </article><article class="produit futur rv">
   <div class="visuel"><img loading="lazy" src="assets/pochettes/viano-pochette-single-serre-ma-main.jpg" alt="VIANO, pochette du single « Serre ma main », chanson française — Cover of the single Serre ma main, French chanson"><span class="parole">« Prends ma main dans le froid, avant que tout se taise. »</span></div>
   <span class="pt">Box CD + poster — Serre ma main</span>
   <span class="pe">Single — Décembre 2026</span>
   <span class="pp">24,99 €</span>
-  <span class="bientot">Bientôt</span>
+  <span class="bientot">À venir</span>
 </article><article class="produit futur rv">
   <div class="visuel"><img loading="lazy" src="assets/pochettes-spotify/viano-pochette-non-officiel.jpg" alt="VIANO, pochette Non officiel, album 2009, chanson française — VIANO cover art, Non officiel album 2009, French chanson"><span class="parole">« On n'existe pas »</span></div>
   <span class="pt">CD — Les ères précédentes</span>
   <span class="pe">Arrêtez le temps (1993) · VIANO (2006) · Non officiel (2009)</span>
   <span class="pp">19,99 €</span>
-  <span class="bientot">Bientôt</span>
+  <span class="bientot">À venir</span>
 </article><article class="produit futur rv">
   <div class="visuel"><img loading="lazy" src="assets/boutique/viano-jeu-de-cartes.jpg" alt="Jeu de cartes collector VIANO, les pochettes des albums en cartes — VIANO collector card game, album covers as cards"><span class="parole">18 cartes, les pochettes de tous les albums.</span></div>
   <span class="pt">Jeu de cartes — Collector</span>
