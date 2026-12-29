@@ -1,0 +1,51 @@
+name: Assemblage binaires
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assembler et verifier SHA-256
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, os, sys
+          FILES=[
+           ("assets/viano-debout-single-web.mp3",36,"e1ef81b8aebbb94cd93fd8d53bb60aa8847266476cbc5b1a008772736df28fc6"),
+           ("assets/boutique/viano-hoodie-broderie-coeur.jpg",3,"bd3946315948a1868bde1b32e5cd39c979fa04809c1c3c52b4ce24b41bebf930"),
+           ("assets/boutique/viano-sweat-silhouette-dos.jpg",3,"a8789527b97cc1f1d04a9749a4039b7aafa126f346df5d1e737dee4d92284d26"),
+           ("assets/boutique/viano-tshirt-broderie-coeur.jpg",3,"7d4776618779b2469bcf0a75171fd7b5a4b33a33271fe2002537d64511ea32ef"),
+           ("assets/boutique/viano-casquette-silhouette.jpg",3,"9d31b8ff7c940c3585200d0e65a5069a64cf1dd58d833fb0e7e0e43a013fc0b5"),
+           ("assets/boutique/viano-design-je-vis.jpg",2,"4f52668cc26497ceed2ba3abe327d96bd1489b3bfbdf0e8fec17099ebbc4b84d"),
+           ("assets/boutique/viano-sweat-silhouette-clair.jpg",3,"2268ab34734ef579ec919a06baa444c1d53925f9eb2aa390f0a374848eccf6d2"),
+           ("assets/boutique/viano-tshirt-serre-ma-main-design.png",4,"d013f9ead6335ca66e686e57a5794d8544f1639c02b8a5432f8c7c118e17a8f6"),
+           ("assets/boutique/viano-design-debout.png",3,"075c2e1464e100ed5013f1afdff081dc26ff8ac4697ae85980758d70fe5d58c2"),
+           ("assets/boutique/viano-jeu-de-cartes.jpg",9,"f911d94c226f22a8706df6fd039cc8cfd0bfaead06f4086f2776bf8ab256f09e"),
+          ]
+          for rel,n,want in FILES:
+              parts=[]
+              for i in range(n):
+                  p=f"{rel}.b64part{i:02d}"
+                  assert os.path.exists(p), f"manquant {p}"
+                  parts.append(open(p).read().strip())
+              data=base64.b64decode("".join(parts))
+              h=hashlib.sha256(data).hexdigest()
+              print(rel, len(data), h, "OK" if h==want else "MISMATCH")
+              if h!=want:
+                  print("ABANDON", rel); sys.exit(1)
+              open(rel,"wb").write(data)
+              for i in range(n):
+                  os.remove(f"{rel}.b64part{i:02d}")
+              print("supprimes", n, "morceaux pour", rel)
+          print("TOUS LES HASH VERIFIES")
+          PY
+      - name: Commit des fichiers assembles
+        run: |
+          git config user.name "vianogil-ai"
+          git config user.email "viano.gil@gmail.com"
+          git add -A
+          git status --short
+          git commit -m "Assemblage binaires : MP3 Debout + 9 photos boutique (SHA-256 verifies)" || echo "rien a commiter"
+          git push
