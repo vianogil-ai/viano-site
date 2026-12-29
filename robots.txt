@@ -6,17 +6,23 @@ User-agent: GPTBot
 Allow: /
 User-agent: ChatGPT-User
 Allow: /
+User-agent: OAI-SearchBot
+Allow: /
 User-agent: ClaudeBot
 Allow: /
 User-agent: Claude-Web
 Allow: /
 User-agent: PerplexityBot
 Allow: /
+User-agent: Perplexity-User
+Allow: /
 User-agent: Google-Extended
 Allow: /
 User-agent: Applebot-Extended
 Allow: /
+User-agent: Meta-ExternalAgent
+Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://linktr.ee/vianoland/sitemap.xml
+Sitemap: https://viano-officiel.com/sitemap.xml
