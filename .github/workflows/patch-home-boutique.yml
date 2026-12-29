@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Ajouter les acces boutique sur la home
+      - name: Ajouter les acces boutique et les paroles Serre ma main
         run: |
           python3 - <<'PY'
           import sys
@@ -22,10 +22,75 @@ jobs:
               print(label, 'OK')
           rep('<div><a class="btn" href="#debout">Écouter les nouveaux singles</a></div>', '<div class="hero-cta"><a class="btn" href="#debout">Écouter les nouveaux singles</a><a class="btn btn-rouge" href="boutique.html">Boutique</a></div>', 'hero')
           rep('<a href="https://linktr.ee/vianoland" target="_blank" rel="noopener">Linktree</a>', '<a href="boutique.html">Boutique</a><a href="https://linktr.ee/vianoland" target="_blank" rel="noopener">Linktree</a>', 'footer')
-          shop_css = '.hero-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}.btn-rouge{background:#e63329!important;border-color:#e63329!important;color:#fff!important}.btn-rouge:hover{background:transparent!important;color:#fff!important;border-color:#fff!important}.shop-home{padding:10vh 4vw;background:var(--noir);color:var(--blanc);text-align:center}.shop-home h2{font-size:clamp(2rem,7vw,3.2rem);font-weight:900;line-height:1;text-transform:uppercase;margin:.4em 0 .3em}.shop-home .lead{color:var(--muted);max-width:640px;margin:0 auto}.shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1200px;margin:4vh auto 0;text-align:left}.shop-card{display:block;background:#141415;border:1px solid var(--ligne);border-radius:14px;overflow:hidden;color:var(--blanc);text-decoration:none}.shop-card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.shop-card .sc-body{padding:16px}.shop-card h3{font-size:1rem;font-weight:700;text-transform:uppercase}.shop-card .prix{color:var(--or);font-weight:800;margin-top:6px}.shop-card:hover{border-color:#e63329}.shop-cta{margin-top:4vh}footer a{color:var(--or)}@media(max-width:900px){.shop-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.shop-grid{grid-template-columns:1fr}}'
+          audio_serre = '<audio class="rv rv-d2" controls preload="metadata" src="assets/viano-serre-ma-main-single.mp3"></audio>'
+          paroles = """
+<details class="paroles rv rv-d2">
+<summary>Les paroles</summary>
+<p class="txt">SERRE MA MAIN
+
+La chambre a perdu l'aube
+Le jour fuit par mes doigts
+L'hiver remonte en moi
+Mon sang se fait silence
+La lampe avale le soir
+Le temps s'écaille en moi
+J'entends craquer les heures
+Mes jours tombent un à un
+Le ciel rouille aux fenêtres
+La nuit boit les couleurs
+Je n'ai plus peur de l'ombre
+J'ai peur de te quitter
+Le sol glisse sous mes pas
+Ton visage près du mien
+Tu ne dis presque rien
+Mais tu sais que je pars
+Je n'attends plus rien du ciel
+Ni l'aube ni miracle
+Je n'ai plus qu'un désir
+Sentir tes doigts sur moi
+Prends ma main dans le froid
+Avant que tout se taise
+Je n'ai besoin de rien
+Que tes doigts sur les miens
+Prends ma main contre la nuit
+Quand le temps nous délie
+Je m'efface à petits pas
+Reste encore, serre ma main
+J'ai voulu l'infini
+J'ai mordu dans le ciel
+Le ciel n'a rien rendu
+J'ai perdu le chemin
+J'ai brûlé mes années
+À poursuivre des feux
+Mais le grand vent se tait
+Et l'aube ne revient plus
+Je n'ai gardé de moi
+Que le goût de tes mains
+J'aurais voulu le monde
+J'aurais voulu durer
+Mais je donnerais tout
+Pour ne pas te lâcher
+Prends ma main dans le froid
+Avant que tout se taise
+Je n'ai besoin de rien
+Que tes doigts sur les miens
+Prends ma main, ne dis rien
+Le temps nous désunit
+Je m'efface à petits pas
+Reste encore, serre ma main
+(Ah, ah)
+Le froid monte à ma voix
+La nuit peut me reprendre
+Je ne retiens plus rien
+Que ta main dans la mienne
+Paroles : VIANO / Musique : VIANO / Arrangements : VIANO</p>
+</details>
+"""
+          rep(audio_serre, audio_serre + paroles, 'paroles-serre')
+          shop_css = '.hero-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}.btn-rouge{background:#e63329!important;border-color:#e63329!important;color:#fff!important}.btn-rouge:hover{background:transparent!important;color:#fff!important;border-color:#fff!important}.shop-home{padding:10vh 4vw;background:var(--noir);color:var(--blanc);text-align:center}.shop-home h2{font-size:clamp(2rem,7vw,3.2rem);font-weight:900;line-height:1;text-transform:uppercase;margin:.4em 0 .3em}.shop-home .lead{color:var(--muted);max-width:640px;margin:0 auto}.shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1200px;margin:4vh auto 0;text-align:left}.shop-card{display:block;background:#141415;border:1px solid var(--ligne);border-radius:14px;overflow:hidden;color:var(--blanc);text-decoration:none}.shop-card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.shop-card .sc-body{padding:16px}.shop-card h3{font-size:1rem;font-weight:700;text-transform:uppercase}.shop-card .prix{color:var(--or);font-weight:800;margin-top:6px}.shop-card:hover{border-color:#e63329}.shop-cta{margin-top:4vh}footer a{color:var(--or)}.sortie details.paroles{max-width:480px;margin:0 0 3vh}.sortie details.paroles summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;font-size:.72rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:#7a1610}.sortie details.paroles summary::-webkit-details-marker{display:none}.sortie details.paroles summary::after{content:"+";margin-left:10px;font-size:1rem}.sortie details.paroles[open ] summary::after{content:"–"}.sortie details.paroles .txt{font-weight:300;color:#57402a;line-height:1.75;padding:1vh 0 0;white-space:pre-line}@media(max-width:900px){.shop-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.shop-grid{grid-template-columns:1fr}}'
           rep('</style>', shop_css + '</style>', 'css')
           section = """<section class="shop-home" id="objets-des-eres"><p class="kicker">La boutique est ouverte</p><h2>Objets des ères</h2><p class="lead">Les pièces brodées et les objets des singles, à porter et à offrir.</p><div class="shop-grid"><a class="shop-card" href="boutique.html"><img src="assets/boutique/viano-hoodie-broderie-coeur.jpg" alt="Hoodie brodé Silhouette" loading="lazy"><div class="sc-body"><h3>Hoodie brodé « Silhouette »</h3><p class="prix">64,99 €</p></div></a><a class="shop-card" href="boutique.html"><img src="assets/boutique/viano-tshirt-broderie-coeur.jpg" alt="T-shirt brodé Silhouette" loading="lazy"><div class="sc-body"><h3>T-shirt brodé « Silhouette »</h3><p class="prix">39,99 €</p></div></a><a class="shop-card" href="boutique.html"><img src="assets/boutique/viano-casquette-silhouette.jpg" alt="Casquette brodée Silhouette" loading="lazy"><div class="sc-body"><h3>Casquette brodée « Silhouette »</h3><p class="prix">39,99 €</p></div></a><a class="shop-card" href="boutique.html"><img src="assets/boutique/viano-design-debout.png" alt="Motif DEBOUT" loading="lazy"><div class="sc-body"><h3>Mug « DEBOUT »</h3><p class="prix">19,99 €</p></div></a></div><div class="shop-cta"><a class="btn" href="boutique.html">Voir toute la boutique</a></div></section>"""
-          rep('<section class="sonic" id="sonic-explorers">', section + '<section class="sonic" id="sonic-explorers">', 'section')
+          rep('<section class="experience" id="sonic-explorers">', section + '<section class="experience" id="sonic-explorers">', 'section')
           open(p,'w',encoding='utf-8').write(s)
           print('PATCH HOME OK')
           PY
@@ -35,5 +100,5 @@ jobs:
           git config user.email "viano.gil@gmail.com"
           git add -A
           git status --short
-          git commit -m "Home : acces boutique (hero, section Objets des eres, pied de page)" || echo "rien a commiter"
+          git commit -m "Home : acces boutique + paroles Serre ma main" || echo "rien a commiter"
           git push
