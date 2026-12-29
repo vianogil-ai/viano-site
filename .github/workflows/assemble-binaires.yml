@@ -16,7 +16,7 @@ jobs:
           ("assets/boutique/viano-mug-debout.jpg",1,"97afcd744420be43480c33a988df97edf96c2ab44061ed315bc5abfedf76756d"),
           ("assets/boutique/viano-tshirt-je-vis.jpg",1,"150fe11b05d20a8cab676e01de55621cabf25db4548d353c2873d7f3d154e2a3"),
           ("assets/boutique/viano-tshirt-serre-ma-main.jpg",1,"97feaef5522cbaa4e15b9a2bdc47b892cb293efd2c15407ee6e63b87048ce15a"),
-         ]
+             ]
           for rel,n,want in FILES:
               parts=[]
               for i in range(n):
