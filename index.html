@@ -559,7 +559,38 @@ footer small{color:var(--gris);letter-spacing:.2em;text-transform:uppercase;font
 .consent input{width:18px;height:18px;accent-color:var(--or)}
 input[type=text]{flex:1;min-width:200px;padding:20px 24px;border:0;background:transparent;color:#fff;font-family:'Montserrat',sans-serif;font-size:16px;outline:none}
 input[type=text]::placeholder{color:var(--gris)}
-.hero-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}.btn-rouge{background:#e63329!important;border-color:#e63329!important;color:#fff!important}.btn-rouge:hover{background:transparent!important;color:#fff!important;border-color:#fff!important}.shop-home{padding:10vh 4vw;background:var(--noir);color:var(--blanc);text-align:center}.shop-home h2{font-size:clamp(2rem,7vw,3.2rem);font-weight:900;line-height:1;text-transform:uppercase;margin:.4em 0 .3em}.shop-home .lead{color:var(--muted);max-width:640px;margin:0 auto}.shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1200px;margin:4vh auto 0;text-align:left}.shop-card{display:block;background:#141415;border:1px solid var(--ligne);border-radius:14px;overflow:hidden;color:var(--blanc);text-decoration:none}.shop-card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.shop-card .sc-body{padding:16px}.shop-card h3{font-size:1rem;font-weight:700;text-transform:uppercase}.shop-card .prix{color:var(--or);font-weight:800;margin-top:6px}.shop-card:hover{border-color:#e63329}.shop-cta{margin-top:4vh}footer a{color:var(--or)}.sortie details.paroles{max-width:480px;margin:0 0 3vh}.sortie details.paroles summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;font-size:.72rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:#7a1610}.sortie details.paroles summary::-webkit-details-marker{display:none}.sortie details.paroles summary::after{content:"+";margin-left:10px;font-size:1rem}.sortie details.paroles[open ] summary::after{content:"–"}.sortie details.paroles .txt{font-weight:300;color:#57402a;line-height:1.75;padding:1vh 0 0;white-space:pre-line}@media(max-width:900px){.shop-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.shop-grid{grid-template-columns:1fr}}</style>
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}.btn-rouge{background:#e63329!important;border-color:#e63329!important;color:#fff!important}.btn-rouge:hover{background:transparent!important;color:#fff!important;border-color:#fff!important}.shop-home{padding:10vh 4vw;background:var(--noir);color:var(--blanc);text-align:center}.shop-home h2{font-size:clamp(2rem,7vw,3.2rem);font-weight:900;line-height:1;text-transform:uppercase;margin:.4em 0 .3em}.shop-home .lead{color:var(--muted);max-width:640px;margin:0 auto}.shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1200px;margin:4vh auto 0;text-align:left}.shop-card{display:block;background:#141415;border:1px solid var(--ligne);border-radius:14px;overflow:hidden;color:var(--blanc);text-decoration:none}.shop-card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.shop-card .sc-body{padding:16px}.shop-card h3{font-size:1rem;font-weight:700;text-transform:uppercase}.shop-card .prix{color:var(--or);font-weight:800;margin-top:6px}.shop-card:hover{border-color:#e63329}.shop-cta{margin-top:4vh}footer a{color:var(--or)}.sortie details.paroles{max-width:480px;margin:0 0 3vh}.sortie details.paroles summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;font-size:.72rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:#7a1610}.sortie details.paroles summary::-webkit-details-marker{display:none}.sortie details.paroles summary::after{content:"+";margin-left:10px;font-size:1rem}.sortie details.paroles[open ] summary::after{content:"–"}.sortie details.paroles .txt{font-weight:300;color:#57402a;line-height:1.75;padding:1vh 0 0;white-space:pre-line}@media(max-width:900px){.shop-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.shop-grid{grid-template-columns:1fr}}
+/* ——— ÉCOUTE COMPTABILISÉE : embed Spotify, plateformes, écouter puis porter ——— */
+.player-spotify{max-width:480px;margin:3.5vh 0 1.4vh}
+.player-spotify iframe{display:block;width:100%;height:152px;border:0;border-radius:12px;box-shadow:0 18px 50px rgba(60,30,5,.25)}
+.sortie-debout .player-spotify iframe{box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.ecoute-directe{font-size:.8rem;font-weight:300;margin:0 0 2.6vh;color:#57402a}
+.ecoute-directe a{color:#7a1610;font-weight:700;text-decoration:none;border-bottom:1px solid currentColor}
+.sortie-debout .ecoute-directe{color:#e9ddd2}
+.sortie-debout .ecoute-directe a{color:#ff6a55}
+.plateformes{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 3vh;max-width:540px}
+.plateformes a{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border:1px solid rgba(122,74,22,.55);border-radius:999px;color:#7a1610;font-size:.64rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;transition:all .35s var(--ease)}
+.plateformes a:hover{background:var(--rouge);border-color:var(--rouge);color:#fff}
+.sortie-debout .plateformes a{border-color:rgba(255,255,255,.45);color:#fff}
+.sortie-debout .plateformes a:hover{background:#fff;color:#000;border-color:#fff}
+.porter{max-width:540px;margin-top:3.5vh;padding-top:2.6vh;border-top:1px solid rgba(122,74,22,.35)}
+.sortie-debout .porter{border-top-color:rgba(255,255,255,.25)}
+.porter .porter-titre{font-size:.66rem;font-weight:800;letter-spacing:.4em;text-transform:uppercase;color:#a03a17;margin-bottom:1.6vh}
+.sortie-debout .porter .porter-titre{color:#ff6a55}
+.porter ul{list-style:none}
+.porter li{margin-bottom:.9vh}
+.porter li a{font-weight:600;text-decoration:none;color:#33180a;border-bottom:1px solid rgba(122,74,22,.4)}
+.porter li a:hover{color:var(--rouge)}
+.sortie-debout .porter li a{color:#fdf6e9;border-bottom-color:rgba(255,255,255,.35)}
+.sortie-debout .porter li a:hover{color:#ff6a55}
+.porter .porter-prix{font-weight:800;color:#7a1610}
+.sortie-debout .porter .porter-prix{color:#ffb3ab}
+.porter .porter-lettre{margin-top:2vh;font-weight:300;font-size:.92rem;color:#57402a}
+.porter .porter-lettre a{color:#7a1610;font-weight:700;text-decoration:none;border-bottom:1px solid currentColor}
+.sortie-debout .porter .porter-lettre{color:#e9ddd2}
+.sortie-debout .porter .porter-lettre a{color:#ff6a55}
+@media(max-width:480px){.player-spotify iframe{height:152px}.plateformes a{letter-spacing:.16em;padding:10px 13px}}
+</style>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -600,7 +631,15 @@ input[type=text]::placeholder{color:var(--gris)}
     <p class="accroche rv rv-d2">La résilience, le poing dressé.</p>
     <p class="desc rv rv-d2">« Debout », sorti en novembre, raconte la résilience. Avec « Serre ma main », il ouvre <em>Obsidian</em>, l'album prévu pour 2027.</p>
     <p class="desc rv rv-d2">« Tomber, se relever, encore, encore. Courir, respirer, plus fort, plus fort. Je vis, je tiens debout ! »</p>
-    <audio class="rv rv-d2" controls preload="metadata" src="assets/viano-debout-single-web.mp3"></audio>
+    <div class="player-spotify rv rv-d2"><iframe src="https://open.spotify.com/embed/track/65colxLerZs8baWFfbDIed?utm_source=generator" width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Écouter « Debout » sur Spotify"></iframe></div>
+    <p class="ecoute-directe rv rv-d2">Sans Spotify&nbsp;? <a href="assets/viano-debout-single-web.mp3">Écoute directe du titre</a></p>
+    <div class="plateformes rv rv-d2" aria-label="Écouter « Debout » sur les plateformes">
+      <a href="https://open.spotify.com/track/65colxLerZs8baWFfbDIed" target="_blank" rel="noopener">Spotify</a>
+      <a href="https://music.apple.com/fr/album/debout/6837200285?i=6837200538" target="_blank" rel="noopener">Apple Music</a>
+      <a href="https://www.deezer.com/track/4425702151" target="_blank" rel="noopener">Deezer</a>
+      <a href="https://music.youtube.com/watch?v=6njq1p1hb2k" target="_blank" rel="noopener">YouTube Music</a>
+      <a href="https://music.amazon.fr/albums/B0HS7QZSGS" target="_blank" rel="noopener">Amazon Music</a>
+    </div>
     <details class="paroles rv rv-d2">
       <summary>Les paroles</summary>
       <p class="txt">J'ai vu la nuit voler mes flammes
@@ -650,8 +689,17 @@ Je vis, je tiens debout !
 Paroles : VIANO / Musique : VIANO / Arrangements : VIANO</p>
     </details>
     <div class="ctas rv rv-d2">
-      <a class="btn" href="https://open.spotify.com/album/0h5J41UCH2jeXzjd5AIh31" target="_blank" rel="noopener">Écouter sur Spotify</a>
-      <a class="btn ghost" href="https://linktr.ee/vianoland" target="_blank" rel="noopener">Tous mes liens</a>
+      <a class="btn" href="https://open.spotify.com/track/65colxLerZs8baWFfbDIed" target="_blank" rel="noopener">Écouter sur Spotify</a>
+      <a class="btn ghost" href="https://open.spotify.com/artist/0viLmEFUHz0LxJTSVVcYQV" target="_blank" rel="noopener">Suivre VIANO sur Spotify</a>
+    </div>
+    <div class="porter rv rv-d2">
+      <p class="porter-titre">Écouter, puis porter</p>
+      <ul>
+        <li><a href="https://viano-shop.fourthwall.com/en-eur/products/t-shirt-viano-je-vis-je-tiens-debout" target="_blank" rel="noopener">T-shirt « Je vis, je tiens debout »</a> <span class="porter-prix">— 39,99&nbsp;€</span></li>
+        <li><a href="https://viano-shop.fourthwall.com/en-eur/products/hoodie-viano-silhouette-brodee" target="_blank" rel="noopener">Hoodie brodé « Silhouette »</a> <span class="porter-prix">— 64,99&nbsp;€</span></li>
+        <li><a href="https://viano-shop.fourthwall.com/en-eur/products/mug-viano-debout" target="_blank" rel="noopener">Mug « DEBOUT »</a> <span class="porter-prix">— 19,99&nbsp;€</span></li>
+      </ul>
+      <p class="porter-lettre">La prochaine chanson, d'abord par lettre&nbsp;: <a href="#lettres">recevoir « Jusqu'à moi »</a>.</p>
     </div>
   </div>
 </section>
@@ -665,7 +713,15 @@ Paroles : VIANO / Musique : VIANO / Arrangements : VIANO</p>
     <p class="accroche rv rv-d2">L'urgence du lien humain.</p>
     <p class="desc rv rv-d2">« Serre ma main » vient de sortir. Avec « Debout », sorti en novembre, elle ouvre <em>Obsidian</em>, l'album prévu pour 2027. « Debout » raconte la résilience ; « Serre ma main », l'urgence du lien humain.</p>
     <p class="desc rv rv-d2">« Prends ma main dans le froid, avant que tout se taise. Je n'ai besoin de rien, que tes doigts sur les miens. »</p>
-    <audio class="rv rv-d2" controls preload="metadata" src="assets/viano-serre-ma-main-single.mp3"></audio>
+    <div class="player-spotify rv rv-d2"><iframe src="https://open.spotify.com/embed/track/2yFdwiozihxbTGOEf7KvKD?utm_source=generator" width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Écouter « Serre ma main » sur Spotify"></iframe></div>
+    <p class="ecoute-directe rv rv-d2">Sans Spotify&nbsp;? <a href="assets/viano-serre-ma-main-single.mp3">Écoute directe du titre</a></p>
+    <div class="plateformes rv rv-d2" aria-label="Écouter « Serre ma main » sur les plateformes">
+      <a href="https://open.spotify.com/track/2yFdwiozihxbTGOEf7KvKD" target="_blank" rel="noopener">Spotify</a>
+      <a href="https://music.apple.com/fr/album/serre-ma-main/6837200285?i=6837200532" target="_blank" rel="noopener">Apple Music</a>
+      <a href="https://www.deezer.com/track/4425702141" target="_blank" rel="noopener">Deezer</a>
+      <a href="https://music.youtube.com/watch?v=8AIjh8ElDBs" target="_blank" rel="noopener">YouTube Music</a>
+      <a href="https://music.amazon.fr/albums/B0HS7QZSGS" target="_blank" rel="noopener">Amazon Music</a>
+    </div>
 <details class="paroles rv rv-d2">
 <summary>Les paroles</summary>
 <p class="txt">SERRE MA MAIN
@@ -728,8 +784,17 @@ Paroles : VIANO / Musique : VIANO / Arrangements : VIANO</p>
 </details>
 
     <div class="ctas rv rv-d2">
-      <a class="btn" href="https://open.spotify.com/artist/0viLmEFUHz0LxJTSVVcYQV" target="_blank" rel="noopener">Écouter sur Spotify</a>
-      <a class="btn ghost" href="https://linktr.ee/vianoland" target="_blank" rel="noopener">Tous mes liens</a>
+      <a class="btn" href="https://open.spotify.com/track/2yFdwiozihxbTGOEf7KvKD" target="_blank" rel="noopener">Écouter sur Spotify</a>
+      <a class="btn ghost" href="https://open.spotify.com/artist/0viLmEFUHz0LxJTSVVcYQV" target="_blank" rel="noopener">Suivre VIANO sur Spotify</a>
+    </div>
+    <div class="porter rv rv-d2">
+      <p class="porter-titre">Écouter, puis porter</p>
+      <ul>
+        <li><a href="https://viano-shop.fourthwall.com/en-eur/products/t-shirt-viano-serre-ma-main-2" target="_blank" rel="noopener">T-shirt « Serre ma main »</a> <span class="porter-prix">— 39,99&nbsp;€</span></li>
+        <li><a href="https://viano-shop.fourthwall.com/en-eur/products/sweat-viano-serre-ma-main" target="_blank" rel="noopener">Sweat « Serre ma main »</a> <span class="porter-prix">— 54,99&nbsp;€</span></li>
+        <li><a href="https://viano-shop.fourthwall.com/en-eur/products/mug-viano-serre-ma-main" target="_blank" rel="noopener">Mug « Serre ma main »</a> <span class="porter-prix">— 19,99&nbsp;€</span></li>
+      </ul>
+      <p class="porter-lettre">La prochaine chanson, d'abord par lettre&nbsp;: <a href="#lettres">recevoir « Jusqu'à moi »</a>.</p>
     </div>
   </div>
 </section>
