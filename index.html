@@ -153,8 +153,8 @@ nav ul a{color:#fff;text-decoration:none;font-size:.66rem;font-weight:600;letter
 
 /* ——— HERO : plein écran, nom immense, halo doré ——— */
 .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;padding:0 4vw 6vh;background:#241503}
-.hero .fond{position:absolute;inset:0;background:url('assets/viano-portrait-pluie-rouge-cinematographique.jpg') center 30%/cover;filter:contrast(1.08) saturate(1.25) brightness(.68);animation:kb 26s var(--ease) infinite alternate}
-@keyframes kb{from{transform:scale(1)}to{transform:scale(1.13) translateY(-1.5%)}}
+.hero .fond{position:absolute;inset:0;background:url('assets/viano-portrait-pluie-rouge-cinematographique.jpg') center 12%/cover;filter:contrast(1.08) saturate(1.25) brightness(.68);transform-origin:68% 18%;animation:kb 26s var(--ease) infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.06)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(26,13,2,.94),rgba(146,84,16,.26) 50%,rgba(20,10,2,.32))}
 .hero>*{position:relative;z-index:2}
 .hero .sur{font-size:.68rem;font-weight:600;letter-spacing:.5em;text-transform:uppercase;color:var(--or-clair);margin-bottom:1.5vh}
