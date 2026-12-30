@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAISEUR D'AUBES — Maison de création poétique | Bientôt</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#faf6ef">
+
+<meta name="description" content="Faiseur d'Aubes — une maison de création poétique, artistique et méditerranéenne portée par VIANO. Des objets faits à la commande, un par un, qui prolongent l'émotion des chansons. Lancement officiel : bientôt.">
+<meta property="og:title" content="FAISEUR D'AUBES — Maison de création poétique">
+<meta property="og:description" content="VIANO crée la musique. Faiseur d'Aubes crée des objets qui prolongent l'émotion. Maison poétique et méditerranéenne — lancement officiel bientôt.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://viano-officiel.com/faiseur-daubes.html">
+<meta property="og:site_name" content="VIANO — Site officiel">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://viano-officiel.com/assets/faiseur-daubes-logo.png">
+<link rel="canonical" href="https://viano-officiel.com/faiseur-daubes.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FAISEUR D'AUBES — Maison de création poétique">
+<meta name="twitter:description" content="Des objets faits à la commande, un par un, dans la lumière méditerranéenne. Lancement officiel : bientôt.">
+<meta name="twitter:image" content="https://viano-officiel.com/assets/faiseur-daubes-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--creme:#faf6ef;--creme2:#f3ecdd;--encre:#211a12;--encre-doux:#5c4f3d;--ligne:rgba(33,26,18,.22);--or:#a97e2f;--ease:cubic-bezier(.19,1,.22,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--creme);color:var(--encre);font-family:'Montserrat',sans-serif;line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--encre);color:var(--creme)}
+a{color:var(--encre)}
+img{display:block;max-width:100%}
+a,button{-webkit-tap-highlight-color:transparent}
+
+/* Barre haute : retour vers l'univers VIANO */
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:22px 4vw;border-bottom:1px solid var(--ligne)}
+.topbar .marque{font-weight:800;font-size:.78rem;letter-spacing:.5em;text-indent:.5em;text-decoration:none}
+.topbar nav{display:flex;gap:34px}
+.topbar nav a{text-decoration:none;font-size:.64rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;border-bottom:1px solid transparent;padding-bottom:2px;transition:border-color .3s}
+.topbar nav a:hover{border-color:var(--encre)}
+
+/* Colonne centrale */
+.feuille{max-width:780px;margin:0 auto;padding:0 5vw}
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv-d1{transition-delay:.12s}.rv-d2{transition-delay:.24s}
+
+/* Signature */
+.signature{padding:11vh 0 2vh;text-align:center}
+.signature .sur{font-size:.66rem;font-weight:600;letter-spacing:.5em;text-transform:uppercase;color:var(--or);margin-bottom:5vh}
+.signature img{width:min(460px,84vw);margin:0 auto}
+.signature .filet{width:54px;height:1px;background:var(--encre);margin:6vh auto 0;opacity:.65}
+
+/* Titre et philosophie */
+.maison{padding:6vh 0 4vh;text-align:center}
+.maison h1{font-size:clamp(2rem,6vw,3.6rem);font-weight:300;line-height:1.16;letter-spacing:.01em}
+.maison h1 strong{font-weight:700}
+.philo{padding:2vh 0 6vh}
+.philo p{font-size:clamp(1.02rem,1.5vw,1.18rem);font-weight:300;color:var(--encre-doux);margin-bottom:3vh;text-align:center}
+.philo p.axe{font-size:clamp(1.2rem,2.2vw,1.5rem);font-weight:500;color:var(--encre);line-height:1.5}
+.philo p.axe em{font-style:italic}
+
+/* Collections */
+.collections{border-top:1px solid var(--ligne);padding:6vh 0 2vh}
+.collections .sur{font-size:.66rem;font-weight:600;letter-spacing:.5em;text-transform:uppercase;color:var(--or);text-align:center;margin-bottom:5vh}
+.collection{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:22px 4px;border-bottom:1px solid var(--ligne)}
+.collection h2{font-size:clamp(1.15rem,2.6vw,1.6rem);font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.collection p{font-weight:300;font-size:.94rem;color:var(--encre-doux);text-align:right;max-width:340px}
+.collection .etoile{color:var(--or);font-size:.8rem}
+
+/* Lancement et inscription */
+.lancement{padding:9vh 0 12vh;text-align:center}
+.lancement .quand{font-size:.7rem;font-weight:700;letter-spacing:.46em;text-transform:uppercase;margin-bottom:2.5vh}
+.lancement .quand .bientot{color:var(--or)}
+.lancement p.intro{font-weight:300;color:var(--encre-doux);max-width:520px;margin:0 auto 5vh}
+form{display:flex;flex-wrap:wrap;max-width:620px;margin:0 auto;border:1px solid var(--encre);background:transparent}
+input[type=email]{flex:1;min-width:240px;padding:19px 22px;border:0;background:transparent;color:var(--encre);font-family:'Montserrat',sans-serif;font-size:16px;outline:none}
+input[type=email]::placeholder{color:#9a8a6e}
+button[type=submit]{background:var(--encre);color:var(--creme);border:0;padding:19px 32px;cursor:pointer;font-family:'Montserrat',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;transition:background .35s,color .35s}
+button[type=submit]:hover{background:var(--or);color:#fff}
+#merci{margin-top:20px;font-weight:600;color:var(--or);min-height:1.6em}
+.lancement .note{margin-top:2.5vh;font-size:.78rem;color:#9a8a6e;font-weight:300}
+
+/* Pied */
+footer{border-top:1px solid var(--ligne);padding:6vh 4vw 7vh;text-align:center}
+footer .sigle{font-size:.72rem;font-weight:700;letter-spacing:.44em;text-transform:uppercase;margin-bottom:2.5vh}
+footer .liens{display:flex;justify-content:center;gap:32px;flex-wrap:wrap;margin-bottom:3vh}
+footer .liens a{font-size:.64rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px}
+footer .liens a:hover{border-color:var(--encre)}
+footer small{color:#9a8a6e;letter-spacing:.18em;text-transform:uppercase;font-size:.62rem}
+
+@media(max-width:820px){
+  .topbar{padding:16px 5vw}
+  .topbar nav{gap:20px}
+  .topbar nav a{font-size:.6rem;letter-spacing:.22em}
+  .signature{padding:8vh 0 1vh}
+  .collection{flex-direction:column;gap:4px;padding:18px 2px}
+  .collection p{text-align:left;max-width:none}
+  form{flex-direction:column}
+  input[type=email]{min-width:0;width:100%;padding:16px 18px}
+  button[type=submit]{width:100%;min-height:52px;padding:16px 18px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://viano-officiel.com/faiseur-daubes.html#maison",
+   "name": "Faiseur d'Aubes",
+   "url": "https://viano-officiel.com/faiseur-daubes.html",
+   "logo": "https://viano-officiel.com/assets/faiseur-daubes-logo.png",
+   "description": "Maison de création poétique, artistique et méditerranéenne portée par VIANO. Des objets faits à la commande, un par un, qui prolongent l'émotion des chansons.",
+   "founder": { "@type": "Person", "name": "Gil Viano-Lorenzi", "alternateName": "VIANO" }
+  },
+  {
+   "@type": "Brand",
+   "name": "Faiseur d'Aubes",
+   "url": "https://viano-officiel.com/faiseur-daubes.html",
+   "logo": "https://viano-officiel.com/assets/faiseur-daubes-logo.png",
+   "slogan": "Des objets qui prolongent l'émotion."
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <a class="marque" href="index.html">VIANO</a>
+  <nav>
+    <a href="boutique.html">Boutique</a>
+    <a href="lettre.html">La lettre</a>
+    <a href="index.html">Accueil</a>
+  </nav>
+</header>
+
+<main class="feuille">
+  <section class="signature">
+    <p class="sur rv">Une maison portée par VIANO</p>
+    <img class="rv rv-d1" src="assets/faiseur-daubes-logo.png" alt="Faiseur d'Aubes — signature calligraphiée de la main de Viano, étoile sous le s final" width="1200" height="398">
+    <div class="filet rv rv-d2" aria-hidden="true"></div>
+  </section>
+
+  <section class="maison">
+    <h1 class="rv">Une maison de<br><strong>création poétique</strong></h1>
+  </section>
+
+  <section class="philo">
+    <p class="axe rv">VIANO crée la musique.<br>Faiseur d'Aubes crée <em>des objets qui prolongent l'émotion</em>.</p>
+    <p class="rv">Une maison poétique, artistique et méditerranéenne. Elle naît des chansons, de la lumière du matin sur la mer, d'un trait libre tracé sans lever la main. Chaque objet part d'un mot, d'un vers, d'un visage entrevu — puis prend le temps d'exister.</p>
+    <p class="rv">Rien en série, rien en stock : chaque pièce est faite à la commande, une par une, pour la personne qui l'attend. Un carnet pour écrire à l'aube. Une carte pour dire ce que la voix n'ose pas. Un objet simple, beau, qui garde une trace de la chanson longtemps après la dernière note.</p>
+    <p class="rv">Signée de la main même du faiseur de chansons, étoile comprise.</p>
+  </section>
+
+  <section class="collections">
+    <p class="sur rv">Les collections qui s'écrivent</p>
+    <div class="collection rv">
+      <h2>Les Carnets d'Aubes</h2>
+      <p>Carnets d'écriture, de pensées et de voyage — pour les mots qui arrivent avant le jour.</p>
+    </div>
+    <div class="collection rv">
+      <h2>Les Visages</h2>
+      <p>Portraits au trait, d'un seul geste : presque rien, presque tout.</p>
+    </div>
+    <div class="collection rv">
+      <h2>La Méditerranée</h2>
+      <p>Le soleil, la mer, la végétation — en aplats de couleur et en lumière.</p>
+    </div>
+    <div class="collection rv">
+      <h2>Les Mots</h2>
+      <p>Des phrases à conserver, des fragments poétiques à offrir ou à garder près de soi.</p>
+    </div>
+    <div class="collection rv">
+      <h2>Les Petites Étoiles <span class="etoile">✳</span></h2>
+      <p>Papeterie et petits objets graphiques, semés comme des étoiles du matin.</p>
+    </div>
+  </section>
+
+  <section class="lancement" id="inscription">
+    <p class="quand rv">Lancement officiel — <span class="bientot">bientôt</span></p>
+    <p class="intro rv rv-d1">Laissez votre e-mail : vous serez tenu au courant du lancement officiel de la maison, et des premières pièces, dès leur parution.</p>
+    <form class="rv rv-d2" action="https://docs.google.com/forms/d/e/1FAIpQLSfyIKh_2-B9JJ5uAh_ePkO-5mSDnCe4imVVyDFeolhLe8ifCQ/formResponse" method="post" target="fda-gf" onsubmit="document.getElementById('merci').textContent='Merci. Vous serez des premiers à savoir quand l\u2019aube se lève.';">
+      <input type="email" name="entry.877131625" required placeholder="votre@email.fr" aria-label="Votre e-mail">
+      <input type="hidden" name="entry.504967281" value="viano-site/faiseur-daubes">
+      <button type="submit">Me prévenir</button>
+    </form>
+    <iframe name="fda-gf" style="display:none" title="Envoi du formulaire"></iframe>
+    <p id="merci" role="status"></p>
+    <p class="note rv">Un seul e-mail au lancement. Aucun bruit, aucune revente de vos données.</p>
+  </section>
+</main>
+
+<footer>
+  <p class="sigle">Faiseur d'Aubes</p>
+  <div class="liens">
+    <a href="index.html">VIANO — Accueil</a>
+    <a href="boutique.html">Boutique</a>
+    <a href="lettre.html">La lettre : Jusqu'à moi</a>
+  </div>
+  <small>© 2026 Faiseur d'Aubes — Maison de création portée par VIANO</small>
+</footer>
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
